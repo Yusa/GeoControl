@@ -4,7 +4,7 @@
 
 The application is deployed and accessible at:
 
-**http://139.162.193.101/**
+**https://merguven.ddns.net/**
 
 ### Default Users
 
