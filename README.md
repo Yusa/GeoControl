@@ -1,5 +1,25 @@
 # GeoControl API
 
+## 🌐 Live Deployment
+
+The application is deployed and accessible at:
+
+**https://merguven.ddns.net/**
+
+### Default Users
+
+The following admin users are automatically created when the application starts:
+
+| Username | Password | Role |
+|----------|----------|------|
+| root | rootpassword | Admin |
+| s343874 | s343874 | Admin |
+| s338210 | s338210 | Admin |
+| s341002 | s341002 | Admin |
+| s330491 | s330491 | Admin |
+
+*Note: Username and password are the same for each student user.*
+
 ## Installation and Setup
 
 ### Prerequisites
